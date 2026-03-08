@@ -1,0 +1,5 @@
+The foundation of Java NIO (Non-blocking I/O) lies in its architecture, key concepts, and understanding of blocking and non-blocking I/O. 
+The Java NIO API is built around the concept of channels and buffers. 
+Channels represent connections to entities capable of performing I/O operations, such as files, sockets, and datagram sockets. 
+Buffers, on the other hand, are containers that hold data to be written or read from channels. 
+Here is a simple diagram to illustrate the relationship between channels and buffers:
